@@ -1,0 +1,16 @@
+{
+  "results/archive/completed_30_speaker/calibration.json": "701a0ea023fc801057d66ee7111b798422ca0445feb2623ca18ca3e43d1a39b3",
+  "results/archive/completed_30_speaker/clone_individual.csv": "f1170f5455f834dbac8be21170a8533a0aed84b9954fb71d4ad9e596b2f19fb3",
+  "results/archive/completed_30_speaker/dev_to_test_selection.csv": "7b71e855a9948702eaf15823af0cf54b1249210d6514aa0079d0e0de4ed5ea07",
+  "results/archive/completed_30_speaker/paired_vs_controls.csv": "d6d8225ec4720805598ecb7358b01420186a10f5bfe75648eb533a608ff46e4c",
+  "results/archive/completed_30_speaker/pareto_frontier.csv": "3cdcee225730b013d546adbf67a8952cdbd24223fa99f9f4be6610ed1f572b5a",
+  "results/archive/completed_30_speaker/protection_individual.csv": "ae363e85a53e5484d8de2fde0ddfd65645082b40e6c5c83efa5f22b4c4c70129",
+  "results/archive/completed_30_speaker/run_manifest.json": "a8bdbe6f108101528501e261a93ecd57bcea9997ab013ac656eae0bd63f3dd3a",
+  "results/archive/completed_30_speaker/summary_all_cloners-all.csv": "231218097a5b9292516752f4582ddd9d57946cdb53f1b4799135bac8f5d7db15",
+  "results/archive/completed_30_speaker/summary_all_cloners-seen.csv": "231218097a5b9292516752f4582ddd9d57946cdb53f1b4799135bac8f5d7db15",
+  "results/archive/completed_30_speaker/summary_dev_cloners-all.csv": "53951a4a8137fb469d8d0d2e22504a6b7759734ca80e781830b776e1f7e58bed",
+  "results/archive/completed_30_speaker/summary_dev_cloners-seen.csv": "53951a4a8137fb469d8d0d2e22504a6b7759734ca80e781830b776e1f7e58bed",
+  "results/archive/completed_30_speaker/summary_test_cloners-all.csv": "a08d6ec9404d21a56aa895a2bb39a73ae0a11d6f0e78f48ad81b866ca77ef29f",
+  "results/archive/completed_30_speaker/summary_test_cloners-seen.csv": "a08d6ec9404d21a56aa895a2bb39a73ae0a11d6f0e78f48ad81b866ca77ef29f",
+  "results/archive/completed_30_speaker/train_log.csv": "9a97bd51ebfb13960727200e87b3c6062d5564a28be672472380c3f9463839b7"
+}

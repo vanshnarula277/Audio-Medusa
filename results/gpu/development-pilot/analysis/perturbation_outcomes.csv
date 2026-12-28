@@ -1,0 +1,5 @@
+Condition,identity_fallback_sum,identity_fallback_mean,identity_selected_sum,identity_selected_mean,identity_output_sum,identity_output_mean,nontrivial_quality_pass_sum,nontrivial_quality_pass_mean,nontrivial_quality_fail_sum,nontrivial_quality_fail_mean,n_trials,split
+DELTA_e100_snr20,0,0.0,0,0.0,0,0.0,4,1.0,0,0.0,4,all
+SF_snr20,0,0.0,0,0.0,0,0.0,4,1.0,0,0.0,4,all
+DELTA_e100_snr20,0,0.0,0,0.0,0,0.0,4,1.0,0,0.0,4,dev
+SF_snr20,0,0.0,0,0.0,0,0.0,4,1.0,0,0.0,4,dev

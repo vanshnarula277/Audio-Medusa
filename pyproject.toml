@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audio-medusa"
+version = "1.3.0rc1"
+description = "Research benchmark for defensive perturbations of speech reference audio"
+requires-python = ">=3.9"
+readme = "README.md"
+dependencies = ["numpy>=1.22,<3", "pandas>=1.5,<3", "scipy>=1.9,<2", "matplotlib>=3.7,<4"]
+
+[project.optional-dependencies]
+audio = ["torch>=2.6,<3", "torchaudio>=2.6,<3", "soundfile>=0.12,<1", "librosa>=0.10,<1", "pesq==0.0.4", "pystoi==0.4.1", "openai-whisper", "speechbrain>=1,<2", "transformers>=4.38,<5", "resemblyzer==0.1.4", "huggingface-hub>=0.20,<1", "safetensors>=0.4", "six==1.17.0"]
+cloning = ["coqui-tts>=0.27,<0.29"]
+
+[project.scripts]
+medusa-analyze = "audio_medusa.analysis:main"
+medusa-benchmark = "audio_medusa.benchmark:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,18 @@
+{
+  "CUDA_PREFLIGHT": {
+    "profile": "cuda_preflight",
+    "files": ["1089_1", "2094_0"],
+    "iterations": {"DELTA_e100_snr20": 2, "SF_snr20": 2},
+    "texts": 1,
+    "seeds": "42",
+    "directory": "cuda-preflight"
+  },
+  "DEVELOPMENT_PILOT": {
+    "profile": "development_pilot",
+    "files": ["1089_1", "1995_0", "5639_0", "2094_0"],
+    "iterations": {"DELTA_e100_snr20": 800, "SF_snr20": 1200},
+    "texts": 2,
+    "seeds": "42",
+    "directory": "development-pilot"
+  }
+}

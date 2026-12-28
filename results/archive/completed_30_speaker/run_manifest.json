@@ -1,0 +1,451 @@
+{
+  "code_version": "v6.0",
+  "profile": "core",
+  "seeds": [
+    42
+  ],
+  "texts": [
+    "This is a voice cloning test to evaluate the protection quality of the audio defense system."
+  ],
+  "device": "cuda",
+  "torch": "2.11.0+cu128",
+  "n_files": 60,
+  "n_speakers": 30,
+  "dev_frac": 0.3,
+  "splits": {
+    "1089": "dev",
+    "1188": "test",
+    "121": "test",
+    "1221": "test",
+    "1284": "test",
+    "1320": "test",
+    "1580": "dev",
+    "1995": "dev",
+    "2094": "dev",
+    "2300": "test",
+    "237": "dev",
+    "260": "test",
+    "2830": "test",
+    "2961": "test",
+    "3570": "dev",
+    "3575": "test",
+    "3729": "test",
+    "4077": "test",
+    "4446": "test",
+    "4507": "test",
+    "4970": "test",
+    "4992": "test",
+    "5105": "dev",
+    "5142": "test",
+    "5639": "dev",
+    "5683": "test",
+    "61": "test",
+    "672": "dev",
+    "6829": "dev",
+    "6930": "test"
+  },
+  "experiments": {
+    "SMOOTH_p80_m20_snr20": {
+      "model_type": "smooth_phase_mag",
+      "family": "smooth_phase",
+      "iterations": 800,
+      "lr": 0.005,
+      "augmentation": true,
+      "snr_min": 20.0,
+      "hard_project": true,
+      "pesq_min": null,
+      "use_hinge": true,
+      "bounded_mcd": true,
+      "constrained": true,
+      "cosine_embed": 3.0,
+      "tau_k": 1.0,
+      "mel_preserve": 1.0,
+      "mel_max": 0.35,
+      "lam_snr": 1.0,
+      "lam_mel": 1.0,
+      "lam_max": 200.0,
+      "eta_snr": 0.05,
+      "eta_mel": 2.0,
+      "temporal_env": 2.0,
+      "content_preserve": 3.0,
+      "content_ce": 1.0,
+      "whisper_interval": 5,
+      "smoothness": 100.0,
+      "delta_energy": 200.0,
+      "phase_reg_w": 0.8,
+      "mag_reg_w": 0.2,
+      "verifier_set": "base",
+      "use_sf": false,
+      "protect_below_hz": 1000,
+      "control_ref": true,
+      "max_phase_ratio": 0.8,
+      "max_mag_ratio": 0.02
+    },
+    "RAW_p80_m20_snr20": {
+      "model_type": "phase_mag",
+      "family": "raw_phase",
+      "iterations": 800,
+      "lr": 0.005,
+      "augmentation": true,
+      "snr_min": 20.0,
+      "hard_project": true,
+      "pesq_min": null,
+      "use_hinge": true,
+      "bounded_mcd": true,
+      "constrained": true,
+      "cosine_embed": 3.0,
+      "tau_k": 1.0,
+      "mel_preserve": 1.0,
+      "mel_max": 0.35,
+      "lam_snr": 1.0,
+      "lam_mel": 1.0,
+      "lam_max": 200.0,
+      "eta_snr": 0.05,
+      "eta_mel": 2.0,
+      "temporal_env": 2.0,
+      "content_preserve": 3.0,
+      "content_ce": 1.0,
+      "whisper_interval": 5,
+      "smoothness": 100.0,
+      "delta_energy": 200.0,
+      "phase_reg_w": 0.8,
+      "mag_reg_w": 0.2,
+      "verifier_set": "base",
+      "use_sf": false,
+      "protect_below_hz": 1000,
+      "control_ref": true,
+      "max_phase_ratio": 0.8,
+      "max_mag_ratio": 0.02
+    },
+    "DELTA_e100_snr20": {
+      "model_type": "delta_only",
+      "family": "delta_only",
+      "iterations": 800,
+      "lr": 0.005,
+      "augmentation": true,
+      "snr_min": 20.0,
+      "hard_project": true,
+      "pesq_min": null,
+      "use_hinge": true,
+      "bounded_mcd": true,
+      "constrained": true,
+      "cosine_embed": 3.0,
+      "tau_k": 1.0,
+      "mel_preserve": 1.0,
+      "mel_max": 0.35,
+      "lam_snr": 1.0,
+      "lam_mel": 1.0,
+      "lam_max": 200.0,
+      "eta_snr": 0.05,
+      "eta_mel": 2.0,
+      "temporal_env": 2.0,
+      "content_preserve": 3.0,
+      "content_ce": 1.0,
+      "whisper_interval": 5,
+      "smoothness": 100.0,
+      "delta_energy": 200.0,
+      "phase_reg_w": 0.8,
+      "mag_reg_w": 0.2,
+      "verifier_set": "base",
+      "use_sf": false,
+      "protect_below_hz": 1000,
+      "control_ref": true,
+      "max_perturb_ratio": 0.1
+    },
+    "SF_snr20": {
+      "model_type": "sf_only",
+      "family": "sf_only",
+      "iterations": 1200,
+      "lr": 0.008,
+      "augmentation": true,
+      "snr_min": 20.0,
+      "hard_project": true,
+      "pesq_min": null,
+      "use_hinge": true,
+      "bounded_mcd": true,
+      "constrained": true,
+      "cosine_embed": 3.0,
+      "tau_k": 1.0,
+      "mel_preserve": 1.0,
+      "mel_max": 0.35,
+      "lam_snr": 1.0,
+      "lam_mel": 1.0,
+      "lam_max": 200.0,
+      "eta_snr": 0.05,
+      "eta_mel": 2.0,
+      "temporal_env": 2.0,
+      "content_preserve": 3.0,
+      "content_ce": 1.0,
+      "whisper_interval": 5,
+      "smoothness": 100.0,
+      "delta_energy": 200.0,
+      "phase_reg_w": 0.8,
+      "mag_reg_w": 0.2,
+      "verifier_set": "base",
+      "use_sf": false,
+      "protect_below_hz": 1000,
+      "control_ref": false,
+      "beta_limit": 0.45,
+      "sq_limit": 0.6,
+      "lpc_limit": 0.03,
+      "gain_limit": 0.25,
+      "param_reg": 0.3
+    },
+    "SMOOTH_p80_m20_snr20_clEnc": {
+      "model_type": "smooth_phase_mag",
+      "family": "smooth_phase+cloner_enc",
+      "iterations": 800,
+      "lr": 0.005,
+      "augmentation": true,
+      "snr_min": 20.0,
+      "hard_project": true,
+      "pesq_min": null,
+      "use_hinge": true,
+      "bounded_mcd": true,
+      "constrained": true,
+      "cosine_embed": 3.0,
+      "tau_k": 1.0,
+      "mel_preserve": 1.0,
+      "mel_max": 0.35,
+      "lam_snr": 1.0,
+      "lam_mel": 1.0,
+      "lam_max": 200.0,
+      "eta_snr": 0.05,
+      "eta_mel": 2.0,
+      "temporal_env": 2.0,
+      "content_preserve": 3.0,
+      "content_ce": 1.0,
+      "whisper_interval": 5,
+      "smoothness": 100.0,
+      "delta_energy": 200.0,
+      "phase_reg_w": 0.8,
+      "mag_reg_w": 0.2,
+      "verifier_set": "base+cloner",
+      "use_sf": false,
+      "protect_below_hz": 1000,
+      "control_ref": true,
+      "max_phase_ratio": 0.8,
+      "max_mag_ratio": 0.02
+    }
+  },
+  "control_refs": [
+    "SMOOTH_p80_m20_snr20",
+    "RAW_p80_m20_snr20",
+    "DELTA_e100_snr20",
+    "SMOOTH_p80_m20_snr20_clEnc"
+  ],
+  "conditions": {
+    "SMOOTH_p80_m20_snr20": {
+      "hash": "4d94757a",
+      "kind": "method",
+      "ref": null
+    },
+    "RAW_p80_m20_snr20": {
+      "hash": "25fe0cbf",
+      "kind": "method",
+      "ref": null
+    },
+    "DELTA_e100_snr20": {
+      "hash": "9aa48ab3",
+      "kind": "method",
+      "ref": null
+    },
+    "SF_snr20": {
+      "hash": "dcb0cef3",
+      "kind": "method",
+      "ref": null
+    },
+    "SMOOTH_p80_m20_snr20_clEnc": {
+      "hash": "636095a3",
+      "kind": "method",
+      "ref": null
+    },
+    "CTL_Random_Phase__SMOOTH_p80_m20_snr20": {
+      "hash": "d53becfa",
+      "kind": "control",
+      "ref": "SMOOTH_p80_m20_snr20"
+    },
+    "CTL_Random_Smooth_Phase__SMOOTH_p80_m20_snr20": {
+      "hash": "86d4eaac",
+      "kind": "control",
+      "ref": "SMOOTH_p80_m20_snr20"
+    },
+    "CTL_White_Noise__SMOOTH_p80_m20_snr20": {
+      "hash": "cbfa3091",
+      "kind": "control",
+      "ref": "SMOOTH_p80_m20_snr20"
+    },
+    "CTL_Shaped_Noise__SMOOTH_p80_m20_snr20": {
+      "hash": "13f735e9",
+      "kind": "control",
+      "ref": "SMOOTH_p80_m20_snr20"
+    },
+    "CTL_MP3__SMOOTH_p80_m20_snr20": {
+      "hash": "bbee1517",
+      "kind": "control",
+      "ref": "SMOOTH_p80_m20_snr20"
+    },
+    "CTL_Random_Phase__RAW_p80_m20_snr20": {
+      "hash": "a81fe437",
+      "kind": "control",
+      "ref": "RAW_p80_m20_snr20"
+    },
+    "CTL_Random_Smooth_Phase__RAW_p80_m20_snr20": {
+      "hash": "b73538f2",
+      "kind": "control",
+      "ref": "RAW_p80_m20_snr20"
+    },
+    "CTL_White_Noise__RAW_p80_m20_snr20": {
+      "hash": "7c3e9028",
+      "kind": "control",
+      "ref": "RAW_p80_m20_snr20"
+    },
+    "CTL_Shaped_Noise__RAW_p80_m20_snr20": {
+      "hash": "6f24dfcc",
+      "kind": "control",
+      "ref": "RAW_p80_m20_snr20"
+    },
+    "CTL_MP3__RAW_p80_m20_snr20": {
+      "hash": "2cf834f2",
+      "kind": "control",
+      "ref": "RAW_p80_m20_snr20"
+    },
+    "CTL_Random_Phase__DELTA_e100_snr20": {
+      "hash": "fc73859a",
+      "kind": "control",
+      "ref": "DELTA_e100_snr20"
+    },
+    "CTL_Random_Smooth_Phase__DELTA_e100_snr20": {
+      "hash": "ff581df8",
+      "kind": "control",
+      "ref": "DELTA_e100_snr20"
+    },
+    "CTL_White_Noise__DELTA_e100_snr20": {
+      "hash": "d9586909",
+      "kind": "control",
+      "ref": "DELTA_e100_snr20"
+    },
+    "CTL_Shaped_Noise__DELTA_e100_snr20": {
+      "hash": "ff4a4daf",
+      "kind": "control",
+      "ref": "DELTA_e100_snr20"
+    },
+    "CTL_MP3__DELTA_e100_snr20": {
+      "hash": "d5b4f308",
+      "kind": "control",
+      "ref": "DELTA_e100_snr20"
+    },
+    "CTL_Random_Phase__SMOOTH_p80_m20_snr20_clEnc": {
+      "hash": "f57cd915",
+      "kind": "control",
+      "ref": "SMOOTH_p80_m20_snr20_clEnc"
+    },
+    "CTL_Random_Smooth_Phase__SMOOTH_p80_m20_snr20_clEnc": {
+      "hash": "c00f63d4",
+      "kind": "control",
+      "ref": "SMOOTH_p80_m20_snr20_clEnc"
+    },
+    "CTL_White_Noise__SMOOTH_p80_m20_snr20_clEnc": {
+      "hash": "18d47492",
+      "kind": "control",
+      "ref": "SMOOTH_p80_m20_snr20_clEnc"
+    },
+    "CTL_Shaped_Noise__SMOOTH_p80_m20_snr20_clEnc": {
+      "hash": "cece7853",
+      "kind": "control",
+      "ref": "SMOOTH_p80_m20_snr20_clEnc"
+    },
+    "CTL_MP3__SMOOTH_p80_m20_snr20_clEnc": {
+      "hash": "7acbc224",
+      "kind": "control",
+      "ref": "SMOOTH_p80_m20_snr20_clEnc"
+    },
+    "CTL_Bandwidth_8k": {
+      "hash": "495febd1",
+      "kind": "control",
+      "ref": null
+    }
+  },
+  "train_encoders": [
+    "ecapa",
+    "xvector",
+    "xtts_enc",
+    "yourtts_enc"
+  ],
+  "eval_groups": {
+    "seen": [
+      "ecapa",
+      "xvector"
+    ],
+    "heldout": [
+      "wavlm_sv",
+      "resemblyzer"
+    ],
+    "clenc": [
+      "xtts_enc",
+      "yourtts_enc"
+    ]
+  },
+  "cloners": [
+    "XTTS",
+    "YourTTS"
+  ],
+  "ffmpeg": true,
+  "calibration": {
+    "ecapa": {
+      "imp_mean": 0.09361195293530801,
+      "imp_std": 0.09077736144254457,
+      "thr": 0.47834450006484985,
+      "eer": 0.0,
+      "n_gen": 30,
+      "n_imp": 1740,
+      "thr_rule": "eer"
+    },
+    "xvector": {
+      "imp_mean": 0.9010780535210138,
+      "imp_std": 0.02841983974740997,
+      "thr": 0.9455183148384094,
+      "eer": 0.03333333333333333,
+      "n_gen": 30,
+      "n_imp": 1740,
+      "thr_rule": "eer"
+    },
+    "xtts_enc": {
+      "imp_mean": 0.2148977995767183,
+      "imp_std": 0.10307947866200544,
+      "thr": 0.41777151823043823,
+      "eer": 0.03333333333333333,
+      "n_gen": 30,
+      "n_imp": 1740,
+      "thr_rule": "eer"
+    },
+    "yourtts_enc": {
+      "imp_mean": 0.20958810319010726,
+      "imp_std": 0.10042115640065367,
+      "thr": 0.486822247505188,
+      "eer": 0.0034482758620689655,
+      "n_gen": 30,
+      "n_imp": 1740,
+      "thr_rule": "eer"
+    },
+    "wavlm_sv": {
+      "imp_mean": 0.7042505895183689,
+      "imp_std": 0.14775437810441983,
+      "thr": 0.8981631398200989,
+      "eer": 0.06666666666666667,
+      "n_gen": 30,
+      "n_imp": 1740,
+      "thr_rule": "eer"
+    },
+    "resemblyzer": {
+      "imp_mean": 0.5612043952633594,
+      "imp_std": 0.0764392094113673,
+      "thr": 0.7734534740447998,
+      "eer": 0.0,
+      "n_gen": 30,
+      "n_imp": 1740,
+      "thr_rule": "eer"
+    }
+  },
+  "minutes": 513.4
+}

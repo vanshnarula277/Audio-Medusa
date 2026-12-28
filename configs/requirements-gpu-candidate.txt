@@ -1,0 +1,21 @@
+# Candidate constraints, pending real CUDA validation.
+# Install torch/torchaudio 2.8.0 using the official cu126 wheel index first.
+torch==2.8.0
+torchaudio==2.8.0
+# Constrain the matching vision wheel if required transitively.
+torchvision==0.23.0
+coqui-tts==0.28.0
+numpy==1.26.4
+setuptools==80.9.0
+six==1.17.0
+transformers==4.57.6
+speechbrain==1.1.1
+openai-whisper==20250625
+huggingface-hub==0.36.0
+librosa==0.11.0
+soundfile==0.13.1
+resemblyzer @ https://files.pythonhosted.org/packages/d9/b5/d897d5de5b2123a1ad5d32e8e007d83f76582f5c32c60992577263bd7c7e/Resemblyzer-0.1.4-py3-none-any.whl#sha256=8f12eb2f1a9982d32e8db7856de754709b59c93a77bcf0ff536584b619a9dd1f
+pesq==0.0.4
+pystoi==0.4.1
+# Resolve the remaining requirements in the isolated Kaggle venv, then freeze
+# every installed distribution after the verified preflight and resume.

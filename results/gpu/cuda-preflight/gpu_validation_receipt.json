@@ -1,0 +1,706 @@
+{
+  "coverage": {
+    "expected": {
+      "baseline_scores": 4,
+      "clean_quality_rows": 2,
+      "clone_rows": 52,
+      "quality_rows": 26
+    },
+    "observed": {
+      "baseline_scores": 4,
+      "clean_quality_rows": 2,
+      "clone_rows": 52,
+      "quality_rows": 26
+    }
+  },
+  "cpu_coqui_weight_comparison": {
+    "XTTS": {
+      "model.pth": {
+        "cpu_sha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "gpu_sha256": "d5822cb1d4bf97c418855e326562a934caa20cef01ebf4c90bf792df0fd5b99e",
+        "match": false
+      },
+      "speakers_xtts.pth": {
+        "cpu_sha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "gpu_sha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "match": true
+      }
+    },
+    "YourTTS": {
+      "model_file.pth": {
+        "cpu_sha256": "017bfd8907c80bb5857d65d0223f0e4e4b9d699ef52e2a853d9cc7eb7e308cf0",
+        "gpu_sha256": "017bfd8907c80bb5857d65d0223f0e4e4b9d699ef52e2a853d9cc7eb7e308cf0",
+        "match": true
+      },
+      "model_se.pth": {
+        "cpu_sha256": "8f96efb20cbeeefd81fd8336d7f0155bf8902f82f9474e58ccb19d9e12345172",
+        "gpu_sha256": "8f96efb20cbeeefd81fd8336d7f0155bf8902f82f9474e58ccb19d9e12345172",
+        "match": true
+      }
+    }
+  },
+  "environment_sha256": "8a299d55fb6988207d44687507bd27aba0af7fd40e5f1a63e6af5e00077a1eb6",
+  "job_timing": {
+    "calibration": {
+      "jobs": 2,
+      "seconds": 7.64
+    },
+    "evaluation": {
+      "jobs": 86,
+      "seconds": 32.29
+    },
+    "protection": {
+      "jobs": 26,
+      "seconds": 62.400000000000006
+    },
+    "synthesis": {
+      "jobs": 56,
+      "seconds": 101.25999999999999
+    }
+  },
+  "method_peak_cuda_bytes": {
+    "DELTA_e100_snr20": 4545427456,
+    "SF_snr20": 4596119552
+  },
+  "method_timing": {
+    "DELTA_e100_snr20": {
+      "count": 2,
+      "max": 2.99,
+      "mean": 2.76
+    },
+    "SF_snr20": {
+      "count": 2,
+      "max": 2.57,
+      "mean": 1.8499999999999999
+    }
+  },
+  "mode": "CUDA_PREFLIGHT",
+  "model_identity": {
+    "coqui_checkpoints": {
+      "XTTS": {
+        "config.json": "d302a22c94a06726f978c1118a9250856c027f061f19b8c0d902794ca49ea2a5",
+        "model.pth": "d5822cb1d4bf97c418855e326562a934caa20cef01ebf4c90bf792df0fd5b99e",
+        "speakers_xtts.pth": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "vocab.json": "928260878a59da8a72a2a5b7687fea29d5106137669d90945430fe17e415304a"
+      },
+      "YourTTS": {
+        "config.json": "5f43a3fa54262200883893744aed8d86afc2bc47dcec52556f85103b4c6621b9",
+        "config_se.json": "fae90047dd3669412abaaee851817faed53e9cdae3f0f50f7558c8d4a61cc7b4",
+        "language_ids.json": "5e0a37a76abc0ac018a43048924b61cf0b82de5879e1ea9a9b24541ce4e45c75",
+        "model_file.pth": "017bfd8907c80bb5857d65d0223f0e4e4b9d699ef52e2a853d9cc7eb7e308cf0",
+        "model_se.pth": "8f96efb20cbeeefd81fd8336d7f0155bf8902f82f9474e58ccb19d9e12345172",
+        "speakers.json": "c97a053a8287e9578a353c8268ac5d8d8a4b469d8bc236b680faafbb85d7017d"
+      }
+    },
+    "coqui_sources": {
+      "XTTS": {
+        "roles": {
+          "config": "config.json",
+          "model": "model.pth",
+          "speakers": "speakers_xtts.pth",
+          "tokenizer": "vocab.json"
+        },
+        "snapshot_revision": "345b56f6fbe25cca7103f7f34e471b8fe8e4945f"
+      },
+      "YourTTS": {
+        "roles": {
+          "config": "config.json",
+          "d_vector_file:0": "speakers.json",
+          "encoder": "model_se.pth",
+          "encoder_config": "config_se.json",
+          "language_ids.json": "language_ids.json",
+          "language_ids_file:0": "language_ids.json",
+          "model": "model_file.pth",
+          "speakers.json": "speakers.json"
+        },
+        "snapshot_revision": null
+      }
+    },
+    "external_cloners": {},
+    "verifier_checkpoints": {
+      "ecapa": {
+        ".gitattributes": "bb9fec3ce9791904de25ddf190a3cee1ffd9f937884db166676f2cc0287a6bef",
+        "README.md": "00f58c3cbd7a7510de9374080da0e82a4c4e8f4df567f7338fe6efe108be705a",
+        "classifier.ckpt": "fd9e3634fe68bd0a427c95e354c0c677374f62b3f434e45b78599950d860d535",
+        "config.json": "15ff7afad09adec0936c31493a7397c13f855914f4579a8393fe82649778a664",
+        "embedding_model.ckpt": "0575cb64845e6b9a10db9bcb74d5ac32b326b8dc90352671d345e2ee3d0126a2",
+        "example1.wav": "bf2dde5cb516939ff619d62fc07d4f4bec5b5d521aee3d07ae51828c9d93be0b",
+        "example2.flac": "0bf6c0ab8a2a9e8cbf89486c33aab80b608a5033d72214436e0557e085484bc9",
+        "hyperparams.yaml": "6f78854fa04ba59e761437b76a2575d3aba5e5016de3e9b69f0c9a5077fb1a41",
+        "label_encoder.txt": "e13c3a167bb4112685670ee896d20e2b565af16b3a4ceeaa8689fa4d22adb8b9",
+        "mean_var_norm_emb.ckpt": "cd70225b05b37be64fc5a95e24395d804231d43f74b2e1e5a513db7b69b34c33"
+      },
+      "resemblyzer": {
+        "distribution_version": "0.1.4",
+        "ignored_training_scalars": {
+          "similarity_bias": -4.1807332038879395,
+          "similarity_weight": 70.89291381835938
+        },
+        "pretrained.pt": "39373b86598fa3da9fcddee6142382efe09777e8d37dc9c0561f41f0070f134e"
+      },
+      "wavlm_sv": {
+        "config.json": "c6ac8c0ce55b18d4612677931036fe5ce78093e87361c552a173f00a0bb07514",
+        "preprocessor_config.json": "99272fe8ccfab114b68b478681ea47ee3a1ce62bb788cb92dd6e4f69fb1f1da2",
+        "pytorch_model.bin": "e906bce2fa42fb497a1d1a9ecf81548adb7e03b12a5644e32d2f42f0d6500fad"
+      },
+      "xvector": {
+        ".gitattributes": "bb9fec3ce9791904de25ddf190a3cee1ffd9f937884db166676f2cc0287a6bef",
+        "README.md": "4e4d52be94453e860992ae97bba7743a7820a63b13ab4315ca1236c75dc02527",
+        "classifier.ckpt": "e84a7cf53ea54fb43298d650f4e2d2bfd9d49b28e7a6ef70aa7d21b05f7d1700",
+        "config.json": "2ffb797a545119d82ff31cf0bd225e4a28089c3dbf8423e64fadd8a559fe86a6",
+        "embedding_model.ckpt": "9d96cafa0ede1a84799b67dc9b5645f31f5b7d094e7e4775e5d5c12547883a93",
+        "example1.wav": "bf2dde5cb516939ff619d62fc07d4f4bec5b5d521aee3d07ae51828c9d93be0b",
+        "hyperparams.yaml": "695372d672cb5506d4f267f8e10c54a8915ac14a2f37e23497bfee44100762c4",
+        "label_encoder.txt": "25876a0d95aa0e44f4f53ae20b2bd4ccad1ccefc67c69b8824bfafe1f4d66894",
+        "mean_var_norm_emb.ckpt": "d061fe599653c74757602c3cdba996fecc64c6188a422152714b922ebc5df640"
+      }
+    },
+    "verifier_revisions": {
+      "ecapa": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+      "wavlm_sv": "feb593a6c23c1cc3d9510425c29b0a14d2b07b1e",
+      "xvector": "56895a2df401be4150a159f3a1c653f00051d477"
+    },
+    "whisper_checkpoints": {
+      "base": "ed3a0b6b1c0edf879ad9b11b1af5a0e6ab5db9205f891f668f8b0e6c6326e34e",
+      "tiny": "65147644a518d12f04e32d6f3b26facc3f8dd46e5390956a9424a650c0ce22b9"
+    }
+  },
+  "nontrivial_quality_pass_counts": {
+    "DELTA_e100_snr20": 0,
+    "SF_snr20": 2
+  },
+  "overall_cuda_memory": {
+    "peak_allocated_bytes": 4596119552,
+    "peak_reserved_bytes": 4678746112
+  },
+  "resume_ledger_sha256": "a0d4e06b2990cce694aa48d0374f92465fff55c1e17c36c4769db350f114c951",
+  "resume_wall_seconds": 66.78511625500005,
+  "resumed_existing_run": false,
+  "runtime": {
+    "cuda_build": "12.6",
+    "cuda_device": "Tesla T4",
+    "ffmpeg_version": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+    "installed_distributions": [
+      [
+        "absl-py",
+        "2.5.1"
+      ],
+      [
+        "aiohappyeyeballs",
+        "2.7.1"
+      ],
+      [
+        "aiohttp",
+        "3.14.5"
+      ],
+      [
+        "aiosignal",
+        "1.4.0"
+      ],
+      [
+        "anyascii",
+        "0.3.3"
+      ],
+      [
+        "attrs",
+        "26.1.0"
+      ],
+      [
+        "audio-medusa",
+        "1.3.0rc1"
+      ],
+      [
+        "audio-medusa",
+        "1.3.0rc1"
+      ],
+      [
+        "audioread",
+        "3.1.0"
+      ],
+      [
+        "certifi",
+        "2026.11.20"
+      ],
+      [
+        "cffi",
+        "2.1.1"
+      ],
+      [
+        "charset-normalizer",
+        "3.5.3"
+      ],
+      [
+        "cloudpickle",
+        "3.1.3"
+      ],
+      [
+        "contourpy",
+        "1.3.3"
+      ],
+      [
+        "coqpit-config",
+        "0.2.6"
+      ],
+      [
+        "coqui-tts",
+        "0.28.0"
+      ],
+      [
+        "coqui-tts-trainer",
+        "0.4.0"
+      ],
+      [
+        "cycler",
+        "0.12.1"
+      ],
+      [
+        "cython",
+        "3.3.2"
+      ],
+      [
+        "decorator",
+        "5.3.2"
+      ],
+      [
+        "docopt",
+        "0.6.2"
+      ],
+      [
+        "einops",
+        "0.8.2"
+      ],
+      [
+        "filelock",
+        "4.6.1"
+      ],
+      [
+        "fonttools",
+        "4.69.1"
+      ],
+      [
+        "frozenlist",
+        "1.8.0"
+      ],
+      [
+        "fsspec",
+        "2026.9.0"
+      ],
+      [
+        "grpcio",
+        "1.86.1"
+      ],
+      [
+        "hf-xet",
+        "1.8.2"
+      ],
+      [
+        "huggingface-hub",
+        "0.36.0"
+      ],
+      [
+        "hyperpyyaml",
+        "1.2.3"
+      ],
+      [
+        "idna",
+        "3.22"
+      ],
+      [
+        "inflect",
+        "7.6.0"
+      ],
+      [
+        "jaraco.functools",
+        "4.6.0"
+      ],
+      [
+        "jinja2",
+        "3.1.6"
+      ],
+      [
+        "joblib",
+        "1.6.0"
+      ],
+      [
+        "kiwisolver",
+        "1.5.1"
+      ],
+      [
+        "ko-speech-tools",
+        "0.1.1"
+      ],
+      [
+        "lazy-loader",
+        "0.6"
+      ],
+      [
+        "librosa",
+        "0.11.0"
+      ],
+      [
+        "llvmlite",
+        "0.50.0"
+      ],
+      [
+        "markdown",
+        "3.11.4"
+      ],
+      [
+        "markupsafe",
+        "3.0.3"
+      ],
+      [
+        "matplotlib",
+        "3.11.2"
+      ],
+      [
+        "monotonic-alignment-search",
+        "0.2.2"
+      ],
+      [
+        "more-itertools",
+        "11.2.1"
+      ],
+      [
+        "mpmath",
+        "1.3.0"
+      ],
+      [
+        "msgpack",
+        "1.2.4"
+      ],
+      [
+        "multidict",
+        "7.3.0"
+      ],
+      [
+        "narwhals",
+        "2.31.0"
+      ],
+      [
+        "networkx",
+        "3.6.1"
+      ],
+      [
+        "num2words",
+        "0.5.14"
+      ],
+      [
+        "numba",
+        "0.68.1"
+      ],
+      [
+        "numpy",
+        "1.26.4"
+      ],
+      [
+        "nvidia-cublas-cu12",
+        "12.6.4.1"
+      ],
+      [
+        "nvidia-cuda-cupti-cu12",
+        "12.6.80"
+      ],
+      [
+        "nvidia-cuda-nvrtc-cu12",
+        "12.6.77"
+      ],
+      [
+        "nvidia-cuda-runtime-cu12",
+        "12.6.77"
+      ],
+      [
+        "nvidia-cudnn-cu12",
+        "9.10.2.21"
+      ],
+      [
+        "nvidia-cufft-cu12",
+        "11.3.0.4"
+      ],
+      [
+        "nvidia-cufile-cu12",
+        "1.11.1.6"
+      ],
+      [
+        "nvidia-curand-cu12",
+        "10.3.7.77"
+      ],
+      [
+        "nvidia-cusolver-cu12",
+        "11.7.1.2"
+      ],
+      [
+        "nvidia-cusparse-cu12",
+        "12.5.4.2"
+      ],
+      [
+        "nvidia-cusparselt-cu12",
+        "0.7.1"
+      ],
+      [
+        "nvidia-nccl-cu12",
+        "2.27.3"
+      ],
+      [
+        "nvidia-nvjitlink-cu12",
+        "12.6.85"
+      ],
+      [
+        "nvidia-nvtx-cu12",
+        "12.6.77"
+      ],
+      [
+        "openai-whisper",
+        "20250625"
+      ],
+      [
+        "packaging",
+        "26.4"
+      ],
+      [
+        "pandas",
+        "2.3.3"
+      ],
+      [
+        "pesq",
+        "0.0.4"
+      ],
+      [
+        "pillow",
+        "13.0.0"
+      ],
+      [
+        "pip",
+        "26.3.1"
+      ],
+      [
+        "platformdirs",
+        "4.16.0"
+      ],
+      [
+        "pooch",
+        "1.9.0"
+      ],
+      [
+        "propcache",
+        "0.5.4"
+      ],
+      [
+        "protobuf",
+        "7.37.0"
+      ],
+      [
+        "psutil",
+        "7.2.2"
+      ],
+      [
+        "pycparser",
+        "3.12"
+      ],
+      [
+        "pyparsing",
+        "3.3.4"
+      ],
+      [
+        "pysbd",
+        "0.3.4"
+      ],
+      [
+        "pystoi",
+        "0.4.1"
+      ],
+      [
+        "python-dateutil",
+        "4.0.0"
+      ],
+      [
+        "pytz",
+        "2026.6"
+      ],
+      [
+        "pyyaml",
+        "6.0.5"
+      ],
+      [
+        "regex",
+        "2026.12.10"
+      ],
+      [
+        "requests",
+        "2.34.2"
+      ],
+      [
+        "resemblyzer",
+        "0.1.4"
+      ],
+      [
+        "ruamel.yaml",
+        "0.18.17"
+      ],
+      [
+        "ruamel.yaml.clib",
+        "0.2.15"
+      ],
+      [
+        "safetensors",
+        "0.8.0"
+      ],
+      [
+        "scikit-learn",
+        "1.9.1"
+      ],
+      [
+        "scipy",
+        "1.17.1"
+      ],
+      [
+        "sentencepiece",
+        "0.2.3"
+      ],
+      [
+        "setuptools",
+        "80.9.0"
+      ],
+      [
+        "six",
+        "1.17.0"
+      ],
+      [
+        "soundfile",
+        "0.13.1"
+      ],
+      [
+        "soxr",
+        "1.2.0"
+      ],
+      [
+        "speechbrain",
+        "1.1.1"
+      ],
+      [
+        "sympy",
+        "1.14.0"
+      ],
+      [
+        "tensorboard",
+        "2.22.0"
+      ],
+      [
+        "tensorboard-data-server",
+        "0.7.2"
+      ],
+      [
+        "threadpoolctl",
+        "3.8.0"
+      ],
+      [
+        "tiktoken",
+        "0.14.0"
+      ],
+      [
+        "tokenizers",
+        "0.22.2"
+      ],
+      [
+        "torch",
+        "2.8.0+cu126"
+      ],
+      [
+        "torchaudio",
+        "2.8.0+cu126"
+      ],
+      [
+        "tqdm",
+        "4.70.2"
+      ],
+      [
+        "transformers",
+        "4.57.6"
+      ],
+      [
+        "triton",
+        "3.4.0"
+      ],
+      [
+        "typeguard",
+        "4.7.0"
+      ],
+      [
+        "typing",
+        "3.7.4.3"
+      ],
+      [
+        "typing_extensions",
+        "4.16.0"
+      ],
+      [
+        "tzdata",
+        "2026.6"
+      ],
+      [
+        "urllib3",
+        "2.8.1"
+      ],
+      [
+        "webrtcvad",
+        "2.0.10"
+      ],
+      [
+        "werkzeug",
+        "3.1.9"
+      ],
+      [
+        "wheel",
+        "0.48.0"
+      ],
+      [
+        "yarl",
+        "1.25.1"
+      ]
+    ],
+    "machine": "x86_64",
+    "platform": "Linux",
+    "python": "3.11.17"
+  },
+  "selection_counts": {
+    "DELTA_e100_snr20": {
+      "identity_selected": 2
+    },
+    "SF_snr20": {
+      "gated": 2
+    }
+  },
+  "source_sha256": {
+    "configs/fresh_benchmark.json": "3e5aad960e410b3d51371719199c3be911ef63160fc89c362e3f4d698a322824",
+    "configs/gpu_validation.json": "3917dc5222c04fb48ce64608dbeb4649a5ff81869a7325be884c62faf97cd2b0",
+    "configs/requirements-gpu-candidate.txt": "375f2892298ed6d28f3adbb5ab44498b6bc2e01700634260737dce0406de811f",
+    "data/benchmark_utterances.csv": "97e82e3dabca051badc8c83515b9644e472f0b5be9a5948cf8db8082665f9730",
+    "pyproject.toml": "b98ae0501e7655a4918d625908d5612b60e801b1d94bd85a130f8a56984a672f",
+    "results/validation/local_cpu_manifest.json": "68b43471b9cb62001befdd2f27c0190a922fafdada7b1728530b5ca3213313fb",
+    "scripts/bundle_integrity.py": "bf925ef44b09b6b464af409847b4758bca403580928e5b0f2ee06b6e93671363",
+    "scripts/gpu_validation.py": "2aaeed2d0dea0567463e3d7ffe23efbb0c7851173904e04c5c254943d591fc98",
+    "scripts/monitor_kaggle.py": "a38708938cde63ee2f6782fe09ab9fb7444bdd3acf1bc6fc0cc59c338c220742",
+    "scripts/overnight_runner.py": "9d97e4b07fa30e9cdfb5dd6359b1360e113a2946446933065b8e48e945bf102f",
+    "scripts/prepare_calibration.py": "3d263ab24074cf401313a65ea859236709a07b4443080e7a2f09c7e3562374ba",
+    "scripts/prepare_kaggle_bundle.py": "b7364d7d10c737eb19f0286ce17f0619d3a8317036f324a189cb1ee272de4ed1",
+    "scripts/prepare_librispeech.py": "93b34bd751065789a0e975e7f933855ff8edfb4c51cccd1cf4fcfc931456c5c1",
+    "scripts/prepare_overnight_data.py": "a3a1487d2f66e24203bace574fd36281fa052074aca4a48e494b1b64f926985f",
+    "scripts/provision_models.py": "b4be19c98e72b0f84097c1653f23d8abfa1eabee48ac6a63c3a4bc069224607e",
+    "src/audio_medusa/__init__.py": "1f1b882171cb16d778bc318e5576e23a9314c114633908301af42859f8ee4f2c",
+    "src/audio_medusa/analysis.py": "8ad9660f08fc80ed91818341ad13aa7cf689214eab313fc25549a6ecb47fc3d6",
+    "src/audio_medusa/benchmark.py": "ffbf3bf5719c360e9fcb3b62d3a26b8bb94638c662b3e1760690765877424170",
+    "src/audio_medusa/checkpoints.py": "8a98e0f7b92fe30b4a12a2fc14207b4ae3d2cd41d5048fa3fafa723e2aa5f2fb",
+    "src/audio_medusa/evaluation.py": "af51dcca337f04b5ff9346791a6acf89b9702544bf78099adacb237c41557e21",
+    "src/audio_medusa/models.py": "4c9f5ba447c9b8439d9bb3bf0a07eee7ab2cdb289feb76f27ea597924b3ade3f",
+    "src/audio_medusa/references.py": "dcdfa7d1b0ee89c1bb96003db04cfb60de5b8262202b89ba25399aafc8911dc8",
+    "src/audio_medusa/run_state.py": "24073e76cced88e2aa989584058079591f088f31358d4c7d03dae2f5928b3510",
+    "src/audio_medusa/training.py": "b82b20ea4af644be250e1a6196f147514adec0d57fd2c3c266183e39a202f5f5",
+    "tests/test_gpu_receipt_serialization.py": "26dd33dcb7734e36bc28e5d67ae440e721088efddf495d9afe3df64b0941f9d5",
+    "tests/test_gpu_validation.py": "b9699fec673e4cc13fa75908a047f6c0d51a72c55bbdfc2c1f903f8bd0df11b6",
+    "tests/test_overnight_bundle.py": "12dbc9d760647083ed53274947072ca519793fe9686cf6b469cd571ee3dc67c2",
+    "tests/test_rc13_checkpoint_identity.py": "053c79eb000805fb7862525afd272be6bb03e979381806863d1377d9dba3cae6",
+    "tests/test_release.py": "a2b7154b662d7600c315d67f6501359c995020639abf435678f3a1d29b423ec2"
+  },
+  "status": "passed",
+  "wall_seconds": 273.15474522299996
+}

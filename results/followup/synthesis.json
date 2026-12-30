@@ -1,0 +1,33 @@
+{
+  "model": "YourTTS",
+  "language": "en",
+  "prompt": "The quick brown fox jumps over the lazy dog near the quiet river bank.",
+  "checkpoints": {
+    "model_file.pth": "017bfd8907c80bb5857d65d0223f0e4e4b9d699ef52e2a853d9cc7eb7e308cf0",
+    "config.json": "d282f9278a2f45c384258477dc8c61cff280dca0924a6a14e9217f0954f40e92",
+    "model_se.pth": "8f96efb20cbeeefd81fd8336d7f0155bf8902f82f9474e58ccb19d9e12345172",
+    "config_se.json": "fae90047dd3669412abaaee851817faed53e9cdae3f0f50f7558c8d4a61cc7b4",
+    "speakers.json": "c97a053a8287e9578a353c8268ac5d8d8a4b469d8bc236b680faafbb85d7017d",
+    "language_ids.json": "5e0a37a76abc0ac018a43048924b61cf0b82de5879e1ea9a9b24541ce4e45c75"
+  },
+  "versions": {
+    "torch": "2.8.0+cpu",
+    "torchaudio": "2.8.0+cpu",
+    "speechbrain": "1.1.1",
+    "coqui-tts": "0.28.0",
+    "transformers": "4.57.6",
+    "openai-whisper": "20250625",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "soundfile": "0.14.0",
+    "pesq": "0.0.4",
+    "pystoi": "0.4.1",
+    "librosa": "0.11.0",
+    "resemblyzer": "0.1.4",
+    "huggingface-hub": "0.36.0",
+    "safetensors": "0.8.0",
+    "numba": "0.68.1",
+    "matplotlib": "3.10.8"
+  }
+}

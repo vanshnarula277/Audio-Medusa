@@ -4,7 +4,13 @@ Can a small change to a voice sample make a clone sound less like its speaker? T
 
 This experiment compares two ways of editing a reference recording. One adds a learned waveform directly. The other uses a source–filter model of speech. Both optimize against ECAPA and x-vector embeddings. WavLM-SV and Resemblyzer score the resulting clones independently.
 
-## What transferred?
+## Follow-up on ten additional speakers
+
+I tested whether a learned edit could improve on a simple bandwidth filter adjusted to meet the same minimum speech quality. On YourTTS, the learned edit reduced speaker similarity more for **9 of 10 speakers**. The mean extra drop in raw cosine similarity was **0.0328** (paired 95% interval 0.0136–0.0489). The filter preserved more speech quality, scoring 4.42 versus 3.31 PESQ. No control matched quality on all three measures.
+
+The [follow-up study](FOLLOWUP.md) includes the individual scores, protocol and limitations. Run `python tools/check_clones.py` and `python tools/audit_transfer.py` with NumPy and pandas to verify the numbers. This study uses raw cosine differences. The original pilot below uses normalized differences.
+
+## What transferred in the four-speaker GPU pilot?
 
 | Reference edit | PESQ | SNR (dB) | Similarity drop on optimization encoders | Drop on held-out encoders |
 | --- | ---: | ---: | ---: | ---: |
@@ -13,7 +19,7 @@ This experiment compares two ways of editing a reference recording. One adds a l
 
 The drop measures how far the clone moved away from the speaker, relative to the gap between an unmodified clone and unrelated speakers. A larger drop indicates less resemblance according to that encoder. It isn't a probability of preventing voice cloning.
 
-Across four speakers, all eight edited references passed both quality cutoffs (PESQ ≥ 3 and SNR ≥ 20 dB). The additive edit beat white noise matched on PESQ by **0.0539** on held-out encoders. The 95% speaker bootstrap interval ran from **−0.0096 to 0.1021**, so the comparison is inconclusive. A simple 8 kHz bandwidth control produced a larger mean drop (0.0699) but missed the SNR cutoff for two speakers.
+Across four speakers, all eight edited references passed both quality cutoffs (PESQ ≥ 3 and SNR ≥ 20 dB). The estimated additive advantage over white noise matched on PESQ was **0.0539** on held-out encoders. The 95% speaker bootstrap interval ran from **−0.0096 to 0.1021**, so the comparison is inconclusive. A simple 8 kHz bandwidth control produced a larger mean drop (0.0699) but missed the SNR cutoff for two speakers.
 
 ![Quality and speaker similarity across edits and controls](results/figures/development_pilot.png)
 
